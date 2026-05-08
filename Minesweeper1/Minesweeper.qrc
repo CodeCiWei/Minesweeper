@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icons/failed.png</file>
+        <file>icons/flag.png</file>
+        <file>icons/mine.png</file>
+        <file>icons/playing.png</file>
+        <file>icons/successed.png</file>
+    </qresource>
+</RCC>
